@@ -1,0 +1,22 @@
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node / local tooling (tests run with plain node, no install needed)
+node_modules/
+npm-debug.log*
+
+# Local exports from the agent page
+*.local.json
+exports/
+
+# Logs and temp files
+*.log
+tmp/
